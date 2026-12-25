@@ -1,0 +1,18 @@
+# Terraform downloads
+.terraform/
+
+# Terraform state 
+*.tfstate
+*.tfstate.*
+
+# Private settings
+*.tfvars
+
+# Saved plans and crash logs
+*.tfplan
+crash.log
+crash.*.log
+
+# Network captures and zip files
+*.pcap
+*.zip
