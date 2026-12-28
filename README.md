@@ -38,7 +38,7 @@ five minutes.
 
 ## Tools
 
-AWS (EC2, VPC, IAM, S3, CloudWatch, CloudTrail, SNS, Systems Manager), Terraform, Nmap, Wireshark, tcpdump, Linux
+AWS (EC2, VPC, IAM, S3, CloudWatch, CloudTrail, SNS, Systems Manager), Terraform, Nmap, Wireshark, PowerShell, tcpdump, Linux
 
 ## Repository contents
 
